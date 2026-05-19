@@ -4,6 +4,7 @@ from .code_generator import CodeGeneratorAgent
 from .reviewer import CodeReviewerAgent
 from .refiner import RefinerAgent
 from .documenter import DocumentationAgent
+from .topic_selector import TopicSelectorAgent
 
 __all__ = [
     "RequirementsAnalystAgent",
@@ -12,4 +13,5 @@ __all__ = [
     "CodeReviewerAgent",
     "RefinerAgent",
     "DocumentationAgent",
+    "TopicSelectorAgent",
 ]
